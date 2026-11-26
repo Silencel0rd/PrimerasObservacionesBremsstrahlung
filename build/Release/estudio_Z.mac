@@ -1,0 +1,24 @@
+# Configurar multihilo y bajar el corte de producción a 1 micra (0.001 mm)
+/run/numberOfThreads 8
+/run/setCut 0.001 mm
+/run/initialize
+
+# Run 0: Agua (Z_ef ~ 7.4)
+/det/setMaterial G4_WATER
+/run/beamOn 500000
+
+# Run 1: Aluminio (Z = 13)
+/det/setMaterial G4_Al
+/run/beamOn 500000
+
+# Run 2: Cobre (Z = 29)
+/det/setMaterial G4_Cu
+/run/beamOn 500000
+
+# Run 3: Molibdeno (Z = 42)
+/det/setMaterial G4_Mo
+/run/beamOn 500000
+
+# Run 4: Tungsteno (Z = 74)
+/det/setMaterial G4_W
+/run/beamOn 500000

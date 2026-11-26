@@ -1,0 +1,2233 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\MATLAB\\R2024b\\bin"
+        - "C:\\Program Files\\AutoFirma\\AutoFirma"
+        - "C:\\Program Files (x86)\\EZSIM"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Muse Hub\\lib"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\intelFPGA_lite\\17.1\\modelsim_ase\\win32aloem"
+        - "C:\\questasim64_2025.1_2\\win64"
+        - "C:\\Users\\Propietario\\.dotnet\\tools"
+        - "C:\\Users\\Propietario\\Documents\\GEANT4_26_27\\geant4-v11.4.3\\program_files\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Versi├│n de MSBuild 18.11.0-1.26475.11+3cde5c8ec para .NET Framework
+      Compilaci├│n iniciada a las 26/11/2026 18:10:18.
+      
+      Proyecto "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\4.4.4\\CompilerIdC\\CompilerIdC.vcxproj" en nodo 1 (destinos predeterminados).
+      PrepareForBuild:
+        Creando directorio "Debug\\".
+        La salida estructurada est├í habilitada. El formato del diagn├│stico del compilador reflejar├í la jerarqu├¡a de errores. Consulte https://aka.ms/cpp/structured-output para obtener m├ís detalles.
+        Creando directorio "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Se crear├í "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" porque se especific├│ "AlwaysCreate".
+        Aplicando tarea Touch a "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\4.4.4\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Se eliminar├í el archivo "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+        Aplicando tarea Touch a "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      Compilaci├│n del proyecto terminada "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\4.4.4\\CompilerIdC\\CompilerIdC.vcxproj" (destinos predeterminados).
+      
+      Compilaci├│n correcta.
+          0 Advertencia(s)
+          0 Errores
+      
+      Tiempo transcurrido 00:00:00.92
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/4.4.4/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:102 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/MATLAB/R2024b/bin/"
+      - "C:/Program Files/AutoFirma/AutoFirma/"
+      - "C:/Program Files (x86)/EZSIM/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/"
+      - "C:/questasim64_2025.1_2/win64/"
+      - "C:/Users/Propietario/.dotnet/tools/"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\MATLAB\\R2024b\\bin"
+        - "C:\\Program Files\\AutoFirma\\AutoFirma"
+        - "C:\\Program Files (x86)\\EZSIM"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Muse Hub\\lib"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\intelFPGA_lite\\17.1\\modelsim_ase\\win32aloem"
+        - "C:\\questasim64_2025.1_2\\win64"
+        - "C:\\Users\\Propietario\\.dotnet\\tools"
+        - "C:\\Users\\Propietario\\Documents\\GEANT4_26_27\\geant4-v11.4.3\\program_files\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/MATLAB/R2024b/bin/"
+      - "C:/Program Files/AutoFirma/AutoFirma/"
+      - "C:/Program Files (x86)/EZSIM/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/"
+      - "C:/questasim64_2025.1_2/win64/"
+      - "C:/Users/Propietario/.dotnet/tools/"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/MATLAB/R2024b/bin/lld-link.com"
+      - "C:/Program Files/MATLAB/R2024b/bin/lld-link.exe"
+      - "C:/Program Files/MATLAB/R2024b/bin/lld-link"
+      - "C:/Program Files/AutoFirma/AutoFirma/lld-link.com"
+      - "C:/Program Files/AutoFirma/AutoFirma/lld-link.exe"
+      - "C:/Program Files/AutoFirma/AutoFirma/lld-link"
+      - "C:/Program Files (x86)/EZSIM/lld-link.com"
+      - "C:/Program Files (x86)/EZSIM/lld-link.exe"
+      - "C:/Program Files (x86)/EZSIM/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/lld-link.com"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/lld-link.exe"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/lld-link.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/lld-link.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/lld-link"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/lld-link.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/lld-link.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/lld-link"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/msys64/ucrt64/bin/lld-link.com"
+      - "C:/msys64/ucrt64/bin/lld-link.exe"
+      - "C:/msys64/ucrt64/bin/lld-link"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/lld-link.com"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/lld-link.exe"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/lld-link"
+      - "C:/questasim64_2025.1_2/win64/lld-link.com"
+      - "C:/questasim64_2025.1_2/win64/lld-link.exe"
+      - "C:/questasim64_2025.1_2/win64/lld-link"
+      - "C:/Users/Propietario/.dotnet/tools/lld-link.com"
+      - "C:/Users/Propietario/.dotnet/tools/lld-link.exe"
+      - "C:/Users/Propietario/.dotnet/tools/lld-link"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/lld-link.com"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/lld-link.exe"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\MATLAB\\R2024b\\bin"
+        - "C:\\Program Files\\AutoFirma\\AutoFirma"
+        - "C:\\Program Files (x86)\\EZSIM"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Muse Hub\\lib"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\intelFPGA_lite\\17.1\\modelsim_ase\\win32aloem"
+        - "C:\\questasim64_2025.1_2\\win64"
+        - "C:\\Users\\Propietario\\.dotnet\\tools"
+        - "C:\\Users\\Propietario\\Documents\\GEANT4_26_27\\geant4-v11.4.3\\program_files\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/MATLAB/R2024b/bin/"
+      - "C:/Program Files/AutoFirma/AutoFirma/"
+      - "C:/Program Files (x86)/EZSIM/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/"
+      - "C:/questasim64_2025.1_2/win64/"
+      - "C:/Users/Propietario/.dotnet/tools/"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\MATLAB\\R2024b\\bin"
+        - "C:\\Program Files\\AutoFirma\\AutoFirma"
+        - "C:\\Program Files (x86)\\EZSIM"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Muse Hub\\lib"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\intelFPGA_lite\\17.1\\modelsim_ase\\win32aloem"
+        - "C:\\questasim64_2025.1_2\\win64"
+        - "C:\\Users\\Propietario\\.dotnet\\tools"
+        - "C:\\Users\\Propietario\\Documents\\GEANT4_26_27\\geant4-v11.4.3\\program_files\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/MATLAB/R2024b/bin/"
+      - "C:/Program Files/AutoFirma/AutoFirma/"
+      - "C:/Program Files (x86)/EZSIM/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/"
+      - "C:/questasim64_2025.1_2/win64/"
+      - "C:/Users/Propietario/.dotnet/tools/"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/mt"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/MATLAB/R2024b/bin/mt.com"
+      - "C:/Program Files/MATLAB/R2024b/bin/mt.exe"
+      - "C:/Program Files/MATLAB/R2024b/bin/mt"
+      - "C:/Program Files/AutoFirma/AutoFirma/mt.com"
+      - "C:/Program Files/AutoFirma/AutoFirma/mt.exe"
+      - "C:/Program Files/AutoFirma/AutoFirma/mt"
+      - "C:/Program Files (x86)/EZSIM/mt.com"
+      - "C:/Program Files (x86)/EZSIM/mt.exe"
+      - "C:/Program Files (x86)/EZSIM/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Program Files/CMake/bin/mt.com"
+      - "C:/Program Files/CMake/bin/mt.exe"
+      - "C:/Program Files/CMake/bin/mt"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/mt.com"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/mt.exe"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/mt.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/mt.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/mt"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/mt.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/mt.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/mt"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/mt.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/mt.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/mt"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "C:/msys64/ucrt64/bin/mt.com"
+      - "C:/msys64/ucrt64/bin/mt.exe"
+      - "C:/msys64/ucrt64/bin/mt"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/mt.com"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/mt.exe"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/mt"
+      - "C:/questasim64_2025.1_2/win64/mt.com"
+      - "C:/questasim64_2025.1_2/win64/mt.exe"
+      - "C:/questasim64_2025.1_2/win64/mt"
+      - "C:/Users/Propietario/.dotnet/tools/mt.com"
+      - "C:/Users/Propietario/.dotnet/tools/mt.exe"
+      - "C:/Users/Propietario/.dotnet/tools/mt"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/mt.com"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/mt.exe"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\MATLAB\\R2024b\\bin"
+        - "C:\\Program Files\\AutoFirma\\AutoFirma"
+        - "C:\\Program Files (x86)\\EZSIM"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Muse Hub\\lib"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\intelFPGA_lite\\17.1\\modelsim_ase\\win32aloem"
+        - "C:\\questasim64_2025.1_2\\win64"
+        - "C:\\Users\\Propietario\\.dotnet\\tools"
+        - "C:\\Users\\Propietario\\Documents\\GEANT4_26_27\\geant4-v11.4.3\\program_files\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/MATLAB/R2024b/bin/"
+      - "C:/Program Files/AutoFirma/AutoFirma/"
+      - "C:/Program Files (x86)/EZSIM/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/"
+      - "C:/questasim64_2025.1_2/win64/"
+      - "C:/Users/Propietario/.dotnet/tools/"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\MATLAB\\R2024b\\bin"
+        - "C:\\Program Files\\AutoFirma\\AutoFirma"
+        - "C:\\Program Files (x86)\\EZSIM"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Muse Hub\\lib"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\intelFPGA_lite\\17.1\\modelsim_ase\\win32aloem"
+        - "C:\\questasim64_2025.1_2\\win64"
+        - "C:\\Users\\Propietario\\.dotnet\\tools"
+        - "C:\\Users\\Propietario\\Documents\\GEANT4_26_27\\geant4-v11.4.3\\program_files\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\MATLAB\\R2024b\\bin"
+        - "C:\\Program Files\\AutoFirma\\AutoFirma"
+        - "C:\\Program Files (x86)\\EZSIM"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Muse Hub\\lib"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\intelFPGA_lite\\17.1\\modelsim_ase\\win32aloem"
+        - "C:\\questasim64_2025.1_2\\win64"
+        - "C:\\Users\\Propietario\\.dotnet\\tools"
+        - "C:\\Users\\Propietario\\Documents\\GEANT4_26_27\\geant4-v11.4.3\\program_files\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Versi├│n de MSBuild 18.11.0-1.26475.11+3cde5c8ec para .NET Framework
+      Compilaci├│n iniciada a las 26/11/2026 18:10:20.
+      
+      Proyecto "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\4.4.4\\CompilerIdCXX\\CompilerIdCXX.vcxproj" en nodo 1 (destinos predeterminados).
+      PrepareForBuild:
+        Creando directorio "Debug\\".
+        La salida estructurada est├í habilitada. El formato del diagn├│stico del compilador reflejar├í la jerarqu├¡a de errores. Consulte https://aka.ms/cpp/structured-output para obtener m├ís detalles.
+        Creando directorio "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Se crear├í "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" porque se especific├│ "AlwaysCreate".
+        Aplicando tarea Touch a "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\4.4.4\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Se eliminar├í el archivo "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+        Aplicando tarea Touch a "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Compilaci├│n del proyecto terminada "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\4.4.4\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (destinos predeterminados).
+      
+      Compilaci├│n correcta.
+          0 Advertencia(s)
+          0 Errores
+      
+      Tiempo transcurrido 00:00:00.48
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/4.4.4/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/MATLAB/R2024b/bin/"
+      - "C:/Program Files/AutoFirma/AutoFirma/"
+      - "C:/Program Files (x86)/EZSIM/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/"
+      - "C:/questasim64_2025.1_2/win64/"
+      - "C:/Users/Propietario/.dotnet/tools/"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/MATLAB/R2024b/bin/lld-link.com"
+      - "C:/Program Files/MATLAB/R2024b/bin/lld-link.exe"
+      - "C:/Program Files/MATLAB/R2024b/bin/lld-link"
+      - "C:/Program Files/AutoFirma/AutoFirma/lld-link.com"
+      - "C:/Program Files/AutoFirma/AutoFirma/lld-link.exe"
+      - "C:/Program Files/AutoFirma/AutoFirma/lld-link"
+      - "C:/Program Files (x86)/EZSIM/lld-link.com"
+      - "C:/Program Files (x86)/EZSIM/lld-link.exe"
+      - "C:/Program Files (x86)/EZSIM/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/lld-link.com"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/lld-link.exe"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/lld-link.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/lld-link.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/lld-link"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/lld-link.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/lld-link.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/lld-link"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/msys64/ucrt64/bin/lld-link.com"
+      - "C:/msys64/ucrt64/bin/lld-link.exe"
+      - "C:/msys64/ucrt64/bin/lld-link"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/lld-link.com"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/lld-link.exe"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/lld-link"
+      - "C:/questasim64_2025.1_2/win64/lld-link.com"
+      - "C:/questasim64_2025.1_2/win64/lld-link.exe"
+      - "C:/questasim64_2025.1_2/win64/lld-link"
+      - "C:/Users/Propietario/.dotnet/tools/lld-link.com"
+      - "C:/Users/Propietario/.dotnet/tools/lld-link.exe"
+      - "C:/Users/Propietario/.dotnet/tools/lld-link"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/lld-link.com"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/lld-link.exe"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\MATLAB\\R2024b\\bin"
+        - "C:\\Program Files\\AutoFirma\\AutoFirma"
+        - "C:\\Program Files (x86)\\EZSIM"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Muse Hub\\lib"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\intelFPGA_lite\\17.1\\modelsim_ase\\win32aloem"
+        - "C:\\questasim64_2025.1_2\\win64"
+        - "C:\\Users\\Propietario\\.dotnet\\tools"
+        - "C:\\Users\\Propietario\\Documents\\GEANT4_26_27\\geant4-v11.4.3\\program_files\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake:592 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake:565 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/MATLAB/R2024b/bin/"
+      - "C:/Program Files/AutoFirma/AutoFirma/"
+      - "C:/Program Files (x86)/EZSIM/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/"
+      - "C:/questasim64_2025.1_2/win64/"
+      - "C:/Users/Propietario/.dotnet/tools/"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/EstudioBremsstrahlung/bin/"
+      - "C:/Program Files (x86)/EstudioBremsstrahlung/sbin/"
+      - "C:/Program Files (x86)/EstudioBremsstrahlung/"
+    searched_directories:
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/MATLAB/R2024b/bin/rc.com"
+      - "C:/Program Files/MATLAB/R2024b/bin/rc.exe"
+      - "C:/Program Files/MATLAB/R2024b/bin/rc"
+      - "C:/Program Files/AutoFirma/AutoFirma/rc.com"
+      - "C:/Program Files/AutoFirma/AutoFirma/rc.exe"
+      - "C:/Program Files/AutoFirma/AutoFirma/rc"
+      - "C:/Program Files (x86)/EZSIM/rc.com"
+      - "C:/Program Files (x86)/EZSIM/rc.exe"
+      - "C:/Program Files (x86)/EZSIM/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/rc.com"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/rc.exe"
+      - "C:/Windows/System32/config/systemprofile/AppData/Local/Muse Hub/lib/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/rc.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/rc.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/rc"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/rc.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/rc.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/rc"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/rc.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/rc.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/rc"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "C:/msys64/ucrt64/bin/rc.com"
+      - "C:/msys64/ucrt64/bin/rc.exe"
+      - "C:/msys64/ucrt64/bin/rc"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/rc.com"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/rc.exe"
+      - "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/rc"
+      - "C:/questasim64_2025.1_2/win64/rc.com"
+      - "C:/questasim64_2025.1_2/win64/rc.exe"
+      - "C:/questasim64_2025.1_2/win64/rc"
+      - "C:/Users/Propietario/.dotnet/tools/rc.com"
+      - "C:/Users/Propietario/.dotnet/tools/rc.exe"
+      - "C:/Users/Propietario/.dotnet/tools/rc"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/rc.com"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/rc.exe"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/bin/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/CMake/sbin/rc.com"
+      - "C:/Program Files/CMake/sbin/rc.exe"
+      - "C:/Program Files/CMake/sbin/rc"
+      - "C:/Program Files/CMake/rc.com"
+      - "C:/Program Files/CMake/rc.exe"
+      - "C:/Program Files/CMake/rc"
+      - "C:/Program Files (x86)/EstudioBremsstrahlung/bin/rc.com"
+      - "C:/Program Files (x86)/EstudioBremsstrahlung/bin/rc.exe"
+      - "C:/Program Files (x86)/EstudioBremsstrahlung/bin/rc"
+      - "C:/Program Files (x86)/EstudioBremsstrahlung/sbin/rc.com"
+      - "C:/Program Files (x86)/EstudioBremsstrahlung/sbin/rc.exe"
+      - "C:/Program Files (x86)/EstudioBremsstrahlung/sbin/rc"
+      - "C:/Program Files (x86)/EstudioBremsstrahlung/rc.com"
+      - "C:/Program Files (x86)/EstudioBremsstrahlung/rc.exe"
+      - "C:/Program Files (x86)/EstudioBremsstrahlung/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\MATLAB\\R2024b\\bin"
+        - "C:\\Program Files\\AutoFirma\\AutoFirma"
+        - "C:\\Program Files (x86)\\EZSIM"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Muse Hub\\lib"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\intelFPGA_lite\\17.1\\modelsim_ase\\win32aloem"
+        - "C:\\questasim64_2025.1_2\\win64"
+        - "C:\\Users\\Propietario\\.dotnet\\tools"
+        - "C:\\Users\\Propietario\\Documents\\GEANT4_26_27\\geant4-v11.4.3\\program_files\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/EstudioBremsstrahlung"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/EstudioBremsstrahlung"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-3plhi6"
+      binary: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-3plhi6"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-3plhi6'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_ab724.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Versi├│n de MSBuild 18.11.0-1.26475.11+3cde5c8ec para .NET Framework
+        Compilaci├│n iniciada a las 26/11/2026 18:10:20.
+        
+        Proyecto "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3plhi6\\cmTC_ab724.vcxproj" en nodo 1 (destinos predeterminados).
+        PrepareForBuild:
+          La salida estructurada est├í habilitada. El formato del diagn├│stico del compilador reflejar├í la jerarqu├¡a de errores. Consulte https://aka.ms/cpp/structured-output para obtener m├ís detalles.
+          Creando directorio "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3plhi6\\Debug\\".
+          Creando directorio "cmTC_ab724.dir\\Debug\\cmTC_ab724.tlog\\".
+        InitializeBuildStatus:
+          Se crear├í "cmTC_ab724.dir\\Debug\\cmTC_ab724.tlog\\unsuccessfulbuild" porque se especific├│ "AlwaysCreate".
+          Aplicando tarea Touch a "cmTC_ab724.dir\\Debug\\cmTC_ab724.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_ab724.dir\\Debug\\\\" /Fd"cmTC_ab724.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36260 for x64
+          (C) Microsoft Corporation. Todos los derechos reservados.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_ab724.dir\\Debug\\\\" /Fd"cmTC_ab724.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3plhi6\\Debug\\cmTC_ab724.exe" /INCREMENTAL /ILK:"cmTC_ab724.dir\\Debug\\cmTC_ab724.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-3plhi6/Debug/cmTC_ab724.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-3plhi6/Debug/cmTC_ab724.lib" /MACHINE:X64  /machine:x64 cmTC_ab724.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_ab724.vcxproj -> C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3plhi6\\Debug\\cmTC_ab724.exe
+        FinalizeBuildStatus:
+          Se eliminar├í el archivo "cmTC_ab724.dir\\Debug\\cmTC_ab724.tlog\\unsuccessfulbuild".
+          Aplicando tarea Touch a "cmTC_ab724.dir\\Debug\\cmTC_ab724.tlog\\cmTC_ab724.lastbuildstate".
+        Compilaci├│n del proyecto terminada "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3plhi6\\cmTC_ab724.vcxproj" (destinos predeterminados).
+        
+        Compilaci├│n correcta.
+            0 Advertencia(s)
+            0 Errores
+        
+        Tiempo transcurrido 00:00:00.42
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3plhi6\\Debug\\cmTC_ab724.exe" /INCREMENTAL /ILK:"cmTC_ab724.dir\\Debug\\cmTC_ab724.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-3plhi6/Debug/cmTC_ab724.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-3plhi6/Debug/cmTC_ab724.lib" /MACHINE:X64  /machine:x64 cmTC_ab724.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/HostX64/x64/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.51.36260.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-sjaa9p"
+      binary: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-sjaa9p"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-sjaa9p'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_b684e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Versi├│n de MSBuild 18.11.0-1.26475.11+3cde5c8ec para .NET Framework
+        Compilaci├│n iniciada a las 26/11/2026 18:10:21.
+        
+        Proyecto "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sjaa9p\\cmTC_b684e.vcxproj" en nodo 1 (destinos predeterminados).
+        PrepareForBuild:
+          La salida estructurada est├í habilitada. El formato del diagn├│stico del compilador reflejar├í la jerarqu├¡a de errores. Consulte https://aka.ms/cpp/structured-output para obtener m├ís detalles.
+          Creando directorio "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sjaa9p\\Debug\\".
+          Creando directorio "cmTC_b684e.dir\\Debug\\cmTC_b684e.tlog\\".
+        InitializeBuildStatus:
+          Se crear├í "cmTC_b684e.dir\\Debug\\cmTC_b684e.tlog\\unsuccessfulbuild" porque se especific├│ "AlwaysCreate".
+          Aplicando tarea Touch a "cmTC_b684e.dir\\Debug\\cmTC_b684e.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_b684e.dir\\Debug\\\\" /Fd"cmTC_b684e.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36260 for x64
+          (C) Microsoft Corporation. Todos los derechos reservados.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_b684e.dir\\Debug\\\\" /Fd"cmTC_b684e.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sjaa9p\\Debug\\cmTC_b684e.exe" /INCREMENTAL /ILK:"cmTC_b684e.dir\\Debug\\cmTC_b684e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-sjaa9p/Debug/cmTC_b684e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-sjaa9p/Debug/cmTC_b684e.lib" /MACHINE:X64  /machine:x64 cmTC_b684e.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_b684e.vcxproj -> C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sjaa9p\\Debug\\cmTC_b684e.exe
+        FinalizeBuildStatus:
+          Se eliminar├í el archivo "cmTC_b684e.dir\\Debug\\cmTC_b684e.tlog\\unsuccessfulbuild".
+          Aplicando tarea Touch a "cmTC_b684e.dir\\Debug\\cmTC_b684e.tlog\\cmTC_b684e.lastbuildstate".
+        Compilaci├│n del proyecto terminada "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sjaa9p\\cmTC_b684e.vcxproj" (destinos predeterminados).
+        
+        Compilaci├│n correcta.
+            0 Advertencia(s)
+            0 Errores
+        
+        Tiempo transcurrido 00:00:00.45
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sjaa9p\\Debug\\cmTC_b684e.exe" /INCREMENTAL /ILK:"cmTC_b684e.dir\\Debug\\cmTC_b684e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-sjaa9p/Debug/cmTC_b684e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-sjaa9p/Debug/cmTC_b684e.lib" /MACHINE:X64  /machine:x64 cmTC_b684e.dir\\Debug\\CMakeCXXCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/HostX64/x64/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.51.36260.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake:81 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/PTL/PTLConfig.cmake:56 (find_dependency)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/Geant4Config.cmake:300 (find_dependency)"
+      - "CMakeLists.txt:4 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-77bi60"
+      binary: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-77bi60"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/Modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-77bi60'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_0125c.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Versi├│n de MSBuild 18.11.0-1.26475.11+3cde5c8ec para .NET Framework
+        Compilaci├│n iniciada a las 26/11/2026 18:10:22.
+        
+        Proyecto "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-77bi60\\cmTC_0125c.vcxproj" en nodo 1 (destinos predeterminados).
+        PrepareForBuild:
+          La salida estructurada est├í habilitada. El formato del diagn├│stico del compilador reflejar├í la jerarqu├¡a de errores. Consulte https://aka.ms/cpp/structured-output para obtener m├ís detalles.
+          Creando directorio "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-77bi60\\Debug\\".
+          Creando directorio "cmTC_0125c.dir\\Debug\\cmTC_0125c.tlog\\".
+        InitializeBuildStatus:
+          Se crear├í "cmTC_0125c.dir\\Debug\\cmTC_0125c.tlog\\unsuccessfulbuild" porque se especific├│ "AlwaysCreate".
+          Aplicando tarea Touch a "cmTC_0125c.dir\\Debug\\cmTC_0125c.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_0125c.dir\\Debug\\\\" /Fd"cmTC_0125c.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-77bi60\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36260 for x64
+          (C) Microsoft Corporation. Todos los derechos reservados.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_0125c.dir\\Debug\\\\" /Fd"cmTC_0125c.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-77bi60\\src.c"
+          src.c
+        C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-77bi60\\src.c(1,10): error C1083: No se puede abrir el archivo incluir: 'pthread.h': No such file or directory [C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-77bi60\\cmTC_0125c.vcxproj]
+        Compilaci├│n del proyecto terminada "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-77bi60\\cmTC_0125c.vcxproj" (destinos predeterminados) -- ERROR.
+        
+        ERROR al compilar.
+        
+        "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-77bi60\\cmTC_0125c.vcxproj" (destino predeterminado) (1) ->
+        (ClCompile destino) -> 
+          C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-77bi60\\src.c(1,10): error C1083: No se puede abrir el archivo incluir: 'pthread.h': No such file or directory [C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-77bi60\\cmTC_0125c.vcxproj]
+        
+            0 Advertencia(s)
+            1 Errores
+        
+        Tiempo transcurrido 00:00:00.26
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake:142 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/PTL/PTLConfig.cmake:56 (find_dependency)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/Geant4Config.cmake:300 (find_dependency)"
+      - "CMakeLists.txt:4 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-omm60t"
+      binary: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-omm60t"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/Modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-omm60t'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_bc4b4.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Versi├│n de MSBuild 18.11.0-1.26475.11+3cde5c8ec para .NET Framework
+        Compilaci├│n iniciada a las 26/11/2026 18:10:22.
+        
+        Proyecto "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-omm60t\\cmTC_bc4b4.vcxproj" en nodo 1 (destinos predeterminados).
+        PrepareForBuild:
+          La salida estructurada est├í habilitada. El formato del diagn├│stico del compilador reflejar├í la jerarqu├¡a de errores. Consulte https://aka.ms/cpp/structured-output para obtener m├ís detalles.
+          Creando directorio "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-omm60t\\Debug\\".
+          Creando directorio "cmTC_bc4b4.dir\\Debug\\cmTC_bc4b4.tlog\\".
+        InitializeBuildStatus:
+          Se crear├í "cmTC_bc4b4.dir\\Debug\\cmTC_bc4b4.tlog\\unsuccessfulbuild" porque se especific├│ "AlwaysCreate".
+          Aplicando tarea Touch a "cmTC_bc4b4.dir\\Debug\\cmTC_bc4b4.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_bc4b4.dir\\Debug\\\\" /Fd"cmTC_bc4b4.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-omm60t\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36260 for x64
+          (C) Microsoft Corporation. Todos los derechos reservados.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_bc4b4.dir\\Debug\\\\" /Fd"cmTC_bc4b4.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-omm60t\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-omm60t\\Debug\\cmTC_bc4b4.exe" /INCREMENTAL /ILK:"cmTC_bc4b4.dir\\Debug\\cmTC_bc4b4.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-omm60t/Debug/cmTC_bc4b4.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-omm60t/Debug/cmTC_bc4b4.lib" /MACHINE:X64  /machine:x64 cmTC_bc4b4.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: no se puede abrir el archivo 'pthreads.lib' [C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-omm60t\\cmTC_bc4b4.vcxproj]
+        Compilaci├│n del proyecto terminada "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-omm60t\\cmTC_bc4b4.vcxproj" (destinos predeterminados) -- ERROR.
+        
+        ERROR al compilar.
+        
+        "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-omm60t\\cmTC_bc4b4.vcxproj" (destino predeterminado) (1) ->
+        (Link destino) -> 
+          LINK : fatal error LNK1104: no se puede abrir el archivo 'pthreads.lib' [C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-omm60t\\cmTC_bc4b4.vcxproj]
+        
+            0 Advertencia(s)
+            1 Errores
+        
+        Tiempo transcurrido 00:00:00.31
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake:142 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/PTL/PTLConfig.cmake:56 (find_dependency)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/Geant4Config.cmake:300 (find_dependency)"
+      - "CMakeLists.txt:4 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-6tbio8"
+      binary: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-6tbio8"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/Modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-6tbio8'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_cc720.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Versi├│n de MSBuild 18.11.0-1.26475.11+3cde5c8ec para .NET Framework
+        Compilaci├│n iniciada a las 26/11/2026 18:10:22.
+        
+        Proyecto "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6tbio8\\cmTC_cc720.vcxproj" en nodo 1 (destinos predeterminados).
+        PrepareForBuild:
+          La salida estructurada est├í habilitada. El formato del diagn├│stico del compilador reflejar├í la jerarqu├¡a de errores. Consulte https://aka.ms/cpp/structured-output para obtener m├ís detalles.
+          Creando directorio "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6tbio8\\Debug\\".
+          Creando directorio "cmTC_cc720.dir\\Debug\\cmTC_cc720.tlog\\".
+        InitializeBuildStatus:
+          Se crear├í "cmTC_cc720.dir\\Debug\\cmTC_cc720.tlog\\unsuccessfulbuild" porque se especific├│ "AlwaysCreate".
+          Aplicando tarea Touch a "cmTC_cc720.dir\\Debug\\cmTC_cc720.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_cc720.dir\\Debug\\\\" /Fd"cmTC_cc720.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6tbio8\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36260 for x64
+          (C) Microsoft Corporation. Todos los derechos reservados.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_cc720.dir\\Debug\\\\" /Fd"cmTC_cc720.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6tbio8\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6tbio8\\Debug\\cmTC_cc720.exe" /INCREMENTAL /ILK:"cmTC_cc720.dir\\Debug\\cmTC_cc720.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-6tbio8/Debug/cmTC_cc720.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/CMakeScratch/TryCompile-6tbio8/Debug/cmTC_cc720.lib" /MACHINE:X64  /machine:x64 cmTC_cc720.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: no se puede abrir el archivo 'pthread.lib' [C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6tbio8\\cmTC_cc720.vcxproj]
+        Compilaci├│n del proyecto terminada "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6tbio8\\cmTC_cc720.vcxproj" (destinos predeterminados) -- ERROR.
+        
+        ERROR al compilar.
+        
+        "C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6tbio8\\cmTC_cc720.vcxproj" (destino predeterminado) (1) ->
+        (Link destino) -> 
+          LINK : fatal error LNK1104: no se puede abrir el archivo 'pthread.lib' [C:\\Users\\Propietario\\Documents\\INNOVA_PHYSICS\\Simulaciones\\PrimerasObservacionesBremsstrahlung\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6tbio8\\cmTC_cc720.vcxproj]
+        
+            0 Advertencia(s)
+            1 Errores
+        
+        Tiempo transcurrido 00:00:00.34
+        
+      exitCode: 1
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/Geant4Config.cmake:300 (find_dependency)"
+      - "CMakeLists.txt:4 (find_package)"
+    name: "PTL"
+    configs:
+      -
+        filename: "PTL.cps"
+        kind: "cps"
+      -
+        filename: "ptl.cps"
+        kind: "cps"
+      -
+        filename: "PTLConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "ptl-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "PTL"
+      search_paths:
+        - "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/PTL"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/pkgRedirects/PTLConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/pkgRedirects/ptl-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/pkgRedirects/lib/cps/PTL.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/pkgRedirects/lib/cps/ptl.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/pkgRedirects/share/cps/PTL.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/pkgRedirects/share/cps/ptl.cps"
+        mode: "cps"
+        reason: "no_exist"
+    found:
+      path: "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/PTL/PTLConfig.cmake"
+      mode: "config"
+      version: "3.0.0"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\MATLAB\\R2024b\\bin"
+        - "C:\\Program Files\\AutoFirma\\AutoFirma"
+        - "C:\\Program Files (x86)\\EZSIM"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Muse Hub\\lib"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\intelFPGA_lite\\17.1\\modelsim_ase\\win32aloem"
+        - "C:\\questasim64_2025.1_2\\win64"
+        - "C:\\Users\\Propietario\\.dotnet\\tools"
+        - "C:\\Users\\Propietario\\Documents\\GEANT4_26_27\\geant4-v11.4.3\\program_files\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/EstudioBremsstrahlung"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/EstudioBremsstrahlung"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "CMakeLists.txt:4 (find_package)"
+    name: "Geant4"
+    components:
+      -
+        name: "ui_all"
+        required: true
+        found: true
+      -
+        name: "vis_all"
+        required: true
+        found: true
+    configs:
+      -
+        filename: "Geant4.cps"
+        kind: "cps"
+      -
+        filename: "geant4.cps"
+        kind: "cps"
+      -
+        filename: "Geant4Config.cmake"
+        kind: "cmake"
+      -
+        filename: "geant4-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Geant4"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/pkgRedirects/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/pkgRedirects/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/pkgRedirects/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/pkgRedirects/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/pkgRedirects/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/pkgRedirects/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/wbem/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/wbem/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/wbem/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/wbem/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/wbem/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/wbem/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/WindowsPowerShell/v1.0/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/WindowsPowerShell/v1.0/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/WindowsPowerShell/v1.0/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/WindowsPowerShell/v1.0/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/WindowsPowerShell/v1.0/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/WindowsPowerShell/v1.0/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/OpenSSH/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/OpenSSH/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/OpenSSH/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/OpenSSH/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/OpenSSH/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Windows/System32/OpenSSH/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/MATLAB/R2024b/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/MATLAB/R2024b/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/MATLAB/R2024b/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/MATLAB/R2024b/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/MATLAB/R2024b/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/MATLAB/R2024b/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/AutoFirma/AutoFirma/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/AutoFirma/AutoFirma/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/AutoFirma/AutoFirma/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/AutoFirma/AutoFirma/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/AutoFirma/AutoFirma/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/AutoFirma/AutoFirma/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/EZSIM/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/EZSIM/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/EZSIM/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/EZSIM/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/EZSIM/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/EZSIM/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/dotnet/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/dotnet/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/dotnet/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/dotnet/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/dotnet/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/dotnet/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/CMake/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/CMake/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/CMake/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/CMake/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/CMake/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/CMake/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Git/cmd/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Git/cmd/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Git/cmd/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Git/cmd/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Git/cmd/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Program Files/Git/cmd/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Scripts/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Python313/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Python/Launcher/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Microsoft/WindowsApps/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/AppData/Local/Programs/Microsoft VS Code/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/msys64/ucrt64/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/msys64/ucrt64/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/msys64/ucrt64/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/msys64/ucrt64/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/msys64/ucrt64/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/msys64/ucrt64/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/intelFPGA_lite/17.1/modelsim_ase/win32aloem/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/questasim64_2025.1_2/win64/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/questasim64_2025.1_2/win64/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/questasim64_2025.1_2/win64/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/questasim64_2025.1_2/win64/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/questasim64_2025.1_2/win64/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/questasim64_2025.1_2/win64/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/Geant4Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/geant4-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/share/cps/Geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/share/cps/geant4.cps"
+        mode: "cps"
+        reason: "no_exist"
+    found:
+      path: "C:/Users/Propietario/Documents/GEANT4_26_27/geant4-v11.4.3/program_files/lib/cmake/Geant4/Geant4Config.cmake"
+      mode: "config"
+      version: "11.4.3"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\MATLAB\\R2024b\\bin"
+        - "C:\\Program Files\\AutoFirma\\AutoFirma"
+        - "C:\\Program Files (x86)\\EZSIM"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Muse Hub\\lib"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Propietario\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\intelFPGA_lite\\17.1\\modelsim_ase\\win32aloem"
+        - "C:\\questasim64_2025.1_2\\win64"
+        - "C:\\Users\\Propietario\\.dotnet\\tools"
+        - "C:\\Users\\Propietario\\Documents\\GEANT4_26_27\\geant4-v11.4.3\\program_files\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/EstudioBremsstrahlung"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/EstudioBremsstrahlung"
+...

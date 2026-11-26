@@ -1,0 +1,17 @@
+#class tools::wcsv::ntuple
+#title Espectro y angulo de Bremsstrahlung
+#separator 44
+#vector_separator 59
+#column int EventID
+#column double Energia_keV
+#column double Theta_deg
+#column string Proceso
+19700,4.72078,41.9117,eBrem
+79927,17.4589,39.0706,eBrem
+114371,9.94103,55.9903,eBrem
+138956,6.08966,37.6063,eBrem
+151745,17.0217,110.067,eBrem
+192870,2.7412,13.3235,eBrem
+284171,13.5894,58.0255,eBrem
+404074,1.55329,50.1958,eBrem
+450597,4.49423,73.7243,eBrem

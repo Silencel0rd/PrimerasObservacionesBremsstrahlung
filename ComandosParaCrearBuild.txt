@@ -1,0 +1,8 @@
+cd C:\Users\Propietario\Documents\INNOVA_PHYSICS\Simulaciones\PrimerasObservacionesBremsstrahlung
+mkdir build
+cd build
+cmake ..
+cmake --build . --config Release
+copy estudio_Z.mac Release\
+cd Release
+EstudioBremsstrahlung.exe estudio_Z.mac

@@ -1,0 +1,3 @@
+C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/EstudioBremsstrahlung.dir
+C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Propietario/Documents/INNOVA_PHYSICS/Simulaciones/PrimerasObservacionesBremsstrahlung/build/CMakeFiles/ZERO_CHECK.dir
