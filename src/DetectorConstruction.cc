@@ -7,6 +7,9 @@
 #include "G4SystemOfUnits.hh"
 #include "G4RunManager.hh"
 
+#include "G4VisAttributes.hh"
+#include "G4Colour.hh"
+
 DetectorConstruction::DetectorConstruction()
     : G4VUserDetectorConstruction(), fTargetLogic(nullptr), fMessenger(nullptr) {
     // Comando de macro para cambiar el material sin recompilar: /det/setMaterial G4_W
@@ -36,9 +39,15 @@ G4VPhysicalVolume* DetectorConstruction::Construct() {
     fTargetLogic = new G4LogicalVolume(solidTarget, defaultMat, "Target");
     new G4PVPlacement(0, G4ThreeVector(0, 0, 0), fTargetLogic, "Target", logicWorld, false, 0);
 
-    // 3. Sensor esférico envolvente (radio interno 10 cm, espesor 1 mm)
-    G4Sphere* solidSensor = new G4Sphere("Sensor", 10.0 * cm, 10.1 * cm, 0. * deg, 360. * deg, 0. * deg, 180. * deg);
+    // 3. Sensor esférico envolvente (media esfera)
+    G4Sphere* solidSensor = new G4Sphere("Sensor", 10.0 * cm, 10.1 * cm, 0. * deg, 360. * deg, 0. * deg, 90. * deg);
     G4LogicalVolume* logicSensor = new G4LogicalVolume(solidSensor, vacuum, "Sensor");
+
+    // Atributos visuales: color azul cian translúcido (Alpha = 0.25)
+    G4VisAttributes* visSensor = new G4VisAttributes(G4Colour(0.65, 0.95, 1.0, 0.70));
+    visSensor->SetForceSolid(true);
+    logicSensor->SetVisAttributes(visSensor);
+
     new G4PVPlacement(0, G4ThreeVector(0, 0, 0), logicSensor, "Sensor", logicWorld, false, 0);
 
     return physWorld;

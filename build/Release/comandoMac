@@ -1,0 +1,11 @@
+/control/execute estudio_Z.mac #Para ver resultado grafico desde el .exe
+Release\EstudioBremsstrahlung.exe estudio_Z.mac #Desde terminal pasando el .mac como argumento
+cmake --build . --config Release
+
+/run/setCut 0.001 mm
+
+Release\EstudioBremsstrahlung.exe estudio_Z.mac #Desde terminal pasando el .mac como argumento
+
+/run/beamOn 100000
+
+Release\EstudioBremsstrahlung.exe estudio_grafico.mac #Desde terminal pasando el .mac como argumento
