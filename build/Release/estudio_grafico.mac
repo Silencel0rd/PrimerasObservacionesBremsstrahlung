@@ -1,0 +1,44 @@
+# 1. Corte de producción y material antes de inicializar
+/run/setCut 0.001 mm
+/det/setMaterial G4_Cu
+
+# 2. Inicializar el kernel de Geant4 (crea geometría y física)
+/run/initialize
+
+# 3. Abrir visor gráfico y crear escena (en Geant4 11 en Windows: TOOLSSG_WINDOWS_ZB o OGL)
+/vis/open TOOLSSG_WINDOWS_ZB
+/vis/drawVolume
+/vis/scene/add/trajectories smooth
+/vis/scene/endOfEventAction accumulate 500
+
+# 4. Encuadre y colores por carga (después de crear la escena/visor)
+/vis/geometry/set/visibility World 0 false
+/vis/viewer/set/viewpointThetaPhi 90 180
+/vis/viewer/zoom 1.5
+/vis/modeling/trajectories/select drawByCharge
+
+# 5. Lanzar simulación (empieza con pocos eventos para ver bien las trazas)
+/run/beamOn 200
+/vis/viewer/refresh
+
+# --- Otros materiales (descomenta el que quieras probar) ---
+# Si /det/setMaterial no reconstruye automáticamente la geometría, usa /run/reinitialize:
+# /det/setMaterial G4_WATER
+# /run/reinitialize
+# /run/beamOn 200
+# /vis/viewer/refresh
+
+# /det/setMaterial G4_Al
+# /run/reinitialize
+# /run/beamOn 200
+# /vis/viewer/refresh
+
+# /det/setMaterial G4_Mo
+# /run/reinitialize
+# /run/beamOn 200
+# /vis/viewer/refresh
+
+# /det/setMaterial G4_W
+/run/reinitialize
+/run/beamOn 200
+/vis/viewer/refresh
